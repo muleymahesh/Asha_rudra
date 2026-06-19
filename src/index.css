@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Libre Caslon Text", Georgia, serif;
+  --font-sans: "Work Sans", system-ui, -apple-system, sans-serif;
+  
+  --color-primary-navy: #001f3f;
+  --color-dark-navy: #000613;
+  --color-accent-orange: #fc7127;
+  --color-earth-orange: #a23f00;
+  --color-bg-pale: #fbf9f8;
+  --color-surface-lowest: #ffffff;
+  --color-surface-low: #f5f3f3;
+  --color-surface-container: #efeded;
+  --color-border-gray: #e4e2e2;
+  --color-text-dark: #1b1c1c;
+  --color-text-gray: #43474e;
+}
+
+/* Custom subtle scrollbar and scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fbf9f8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #efeded;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #fc7127;
+}

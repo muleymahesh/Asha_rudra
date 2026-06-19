@@ -1,0 +1,6 @@
+{
+  "name": "Asha Rudra Globals",
+  "description": "Premium agri-export landing page with WordPress Astra theme & Elementor custom layout integration capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
